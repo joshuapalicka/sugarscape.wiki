@@ -1,0 +1,13 @@
+The parameters available in the settings.json file are crucial in determining the behavior and appearance of the simulation. Here's a more detailed description of some of the parameters:
+
+## Rules: 
+This is a dictionary that determines whether different rules are enabled or disabled in the simulation. Some of the available rules include grow, which controls whether the environment grows over time, seasons, which simulates seasonal changes, and pollution, which tracks pollution levels in the environment. The tags rule allows agents to belong to separate tribes depending on their tag makeup, while the combat rule enables agents to engage in combat with each other. Other available rules include procreate, transmit, spice, trade, credit, and inheritance.
+
+## View: 
+This dictionary specifies the values for parameters related to the visualization of the simulation. The grid_size parameter controls the size of the individual cells in the simulation grid. The env_color_hashes control the colors of the different types of cells in the environment. The graph_update_frequency parameter determines how often the data displayed in the simulation's graphs are updated, and create_log_on_exit creates a log file of the simulation data when the program is closed.
+
+## Env: 
+This dictionary specifies the values for parameters related to the environment of the simulation. The is_random parameter controls whether the initial environment and subsequent agent actions are randomly generated or not, while random_seed determines the seed for the random number generator if is_random is set to true. The total_agents parameter determines the number of agents in the simulation, while agent_distributions determines how those agents are distributed in the environment. The max_capacity parameter sets the maximum amount of sugar or spice (if enabled) in a single cell in the environment, and sites specify where the radial dispersions of sugar or spice (if enabled) starts. The growth_factor parameter controls how much the food in the environment grows over time.
+
+## Agents: 
+This dictionary specifies the values for parameters related to the agents in the simulation. The max_agent_metabolism parameter sets the maximum amount of resources an agent consumes per turn, while max_agent_vision sets the maximum distance an agent can see. The initial_endowments parameter determines the initial resources that each agent has, while death_age_range specifies the range of ages at which agents die. Finally, fertility_age_ranges determines the age ranges during which agents are able to reproduce.
