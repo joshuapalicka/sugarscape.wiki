@@ -1,4 +1,3 @@
-# Model Description
 Our Sugarscape implementation consists of three main classes: sugarscape.py, agent.py, and environment.py. These classes work together to simulate the behavior of a society of agents who live on a two-dimensional grid of sugar patches.
 
 
