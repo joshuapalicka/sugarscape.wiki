@@ -1,5 +1,3 @@
-# Getting Started
-
 1. Clone the repository: Begin by cloning our Sugarscape repository from Github onto your local machine.
 
 2. Install dependencies: Our implementation requires Python 3 and matplotlib to run. You can install this library yourself, or through
