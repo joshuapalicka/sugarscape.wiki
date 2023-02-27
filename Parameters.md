@@ -1,4 +1,4 @@
-The parameters available in the settings.json file are crucial in determining the behavior and appearance of the simulation. Here's a more detailed description of some of the parameters:
+The parameters available in the settings.json file are crucial in determining the behavior and appearance of the simulation. All parameters are listed below:
 
 ## Rules
 * grow: enable/disable sugar growth
