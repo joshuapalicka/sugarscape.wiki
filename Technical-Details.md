@@ -6,7 +6,7 @@ One of the project's goals was to keep imports of non-standard libraries to a mi
 ### Deterministic Model
 The Sugarscape model is always deterministic, as a random seed is seeded into a Python `Random` object at the start of each run. This seed can be randomized in the settings, but the model will still be deterministic.
 
-### Conflicting Rules Exception
+### Conflicting or Missing Rules
 Many rules in the Sugarscape Simulation do not work together, and some do not work separately from each other. A `MissingRuleException` or `ConflictingRuleException` will be thrown if there is an issue.
 
 ### Randomized Agent Turn Orders
