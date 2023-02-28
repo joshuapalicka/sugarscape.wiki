@@ -12,7 +12,7 @@ Many rules in the Sugarscape Simulation do not work together, and some do not wo
 ### Randomized Agent Turn Orders
 Agent turn orders are randomized at the start of each timestep, and each agent acts one after another. This means that one cannot parallelize a single Sugarscape environment, but it is possible to run multiple environments in parallel.
 
-### Composition of sugarscape.py
+### Composition of objects
 sugarscape.py consists of one environment object and one to many agent objects.
 
 ### Following the Book as Closely as Possible
