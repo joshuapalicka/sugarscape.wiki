@@ -69,7 +69,7 @@ The parameters available in the settings.json file are crucial in determining th
 ## Agents
 * max_agent_metabolism: An integer value representing the maximum metabolism an agent can have.
 * max_agent_vision: An integer value representing the maximum vision an agent can have.
-* initial_endowments: A dictionary with keys "sugar" and "spice" representing the initial endowments for each initial agent.
+* initial_endowments: A dictionary with keys "min" and "max" representing the minimum and maximum initial endowments for each initial agent.
 * death_age_range: A dictionary with keys "min" and "max" representing the minimum and maximum age an agent can live up to.
 * fertility_age_ranges: A dictionary with keys "male" and "female", each having a dictionary with keys "min_start", "max_start", "min_end", and "max_end". These represent the age ranges in which male and female agents can begin and end reproducing.
 
