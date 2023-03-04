@@ -18,6 +18,7 @@ The parameters available in the settings.json file are crucial in determining th
 * credit: enable/disable agents loaning sugar and spice to others
 * inheritance: enable/disable wealth passing to an agent's children after they die
 * disease: enable/disable disease
+* utilicalc: enable/disable utilitarian calculus decision-making
 
 ## Rule Parameters
 * seasons:
@@ -45,6 +46,8 @@ The parameters available in the settings.json file are crucial in determining th
 * foresight:
   *  range_start: integer value representing the starting range of foresight
   *  range_end: integer value representing the ending range of foresight
+* utilicalc:
+  *  self_interest_scale: unit interval float or null value which determines how much each agent will prefer the decision that benefits them the most, over the decision that benefits the rest of society the most. When null, everyone's utility is considered equally for decision making. When not null, others' utilities are weighted at (multiplied by) (1-self_interest_scale), while the acting agent's decisions are weighted at (self_interest_scale) when determining the best move
 
 ## View
 * start_paused: enable/disable pausing the simulation at the start
