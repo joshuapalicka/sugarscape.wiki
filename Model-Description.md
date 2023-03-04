@@ -17,4 +17,4 @@ The simulation begins by initializing a two-dimensional grid of sugar patches. E
 
 During each time step of the simulation, agents move around the grid and consume sugar based on their current sugar levels and the sugar levels of the patches they occupy. The sugar levels of the patches then increase according to a user-defined growth rate. Agents can also interact with each other, either through trade or conflict, based on their proximity and sugar levels.
 
-Additional rules, such as utilicalc, can be enabled in settings.json to further explore the dynamics of the system. To enable utilicalc, you must disable the moveEat rule, which it replaces, and enable utilicalc, which causes the agents to react differently depending on which other rules are also on. It currently works with pollution, combat, spice, and disease. Other rules, which aren't necessarily directly related to the agent movement decisions, such as trade, can be enabled.
+Additional rules, such as the "spice" rule or custom rules implemented by the user, can be turned on to further explore the dynamics of the system.
